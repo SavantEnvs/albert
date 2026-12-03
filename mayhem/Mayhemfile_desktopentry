@@ -1,0 +1,9 @@
+project: savantenvs/albert
+target: desktopentry
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/desktopentry/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_desktopentry
+    libfuzzer: true
+    timeout: 5

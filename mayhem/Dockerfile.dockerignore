@@ -1,0 +1,5 @@
+# Per-Dockerfile ignore file: overrides upstream's root .dockerignore (which excludes `.*`, i.e. .git,
+# and `*build*`). Keep the full repo incl. .git; drop only local build trees.
+build-fuzz/
+build-tests/
+/build/

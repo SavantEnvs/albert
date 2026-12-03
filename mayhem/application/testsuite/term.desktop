@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Term
+Exec=xterm -e "%f" %U %%
+Categories=System;TerminalEmulator;
+OnlyShowIn=KDE;
+Terminal=true
+Icon=/usr/share/pixmaps/x.png
+Path=/tmp
